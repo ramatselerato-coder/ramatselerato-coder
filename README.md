@@ -29,11 +29,14 @@ I'm an IT student passionate about software development, technology, networking,
     - Project Management
    
       ## Featured Projects
-
-
-
-
-
+      **Portfolio Website**
+      My personal portfolio built with HTML, CSS and JavaScript.
+      **VB.NET Projects**
+      Windows Forms applications and management systems.
+      **Networking Labs**
+      Cisco Packet Tracer networking and IP addressing exercises.
+      **Python Projects**
+      Python programming exercises and beginner projects.
 
 
        ## My 2026 Goals
