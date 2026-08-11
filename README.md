@@ -1,16 +1,53 @@
-## Hi there 👋
+## Hi I'm Lerato Mmapelo Ramatse
+### Aspiring Software Engineer | IT Student
 
-<!--
-**ramatselerato-coder/ramatselerato-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
+I'm an IT student passionate about software development, technology, networking, and building practical solutions.
 
-Here are some ideas to get you started:
+## About Me
+- IT Student
+- Aspiring Software Engineer
+- Interested in Web Development
+- Learning Python
+- Working with VB.NET
+- Interested in Networking & Cybersecurity
+- Always learning and improving my technical skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ## Skills
+  ## Programming & Web Development
+  - HTML
+  - CSS
+  - JavaScript
+  - Python
+  - VB.NET
+ 
+    ## IT & Technology
+    - Cisco Packet Tracer
+    - Networking
+    - Database Design
+    - System Analysis & Design
+    - Project Management
+   
+      ## Featured Projects
+
+
+
+
+
+
+
+       ## My 2026 Goals
+      - Build a strong GitHub portfolio
+      - Develop real-world software projects
+      - Improve my JavaScript and Python skills
+      - Learn more about cybersecurity
+      - Gain practical IT experience
+      - Secure an internship or junior IT/software opportunity
+     
+        ## Connect With Me
+        GitHub: [@ramatselerato-coder] (https://github.com/ramatselerato-coder)
+
+        Thank You for visiting my profile!
+        
+
+
