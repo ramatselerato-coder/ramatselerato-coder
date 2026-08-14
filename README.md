@@ -43,7 +43,7 @@ I'm an IT student passionate about software development, technology, networking,
        ## My 2026 Goals
       - Build a strong GitHub portfolio
       - Develop real-world software projects
-      - Improve my JavaScript and Python skills
+      - Improve my JavaScript,C# and Python skills
       - Learn more about cybersecurity
       - Gain practical IT experience
       - Secure an internship or junior IT/software opportunity
