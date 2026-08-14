@@ -8,7 +8,7 @@ I'm an IT student passionate about software development, technology, networking,
 - IT Student
 - Aspiring Software Engineer
 - Interested in Web Development
-- Learning Python
+- Learning Python & C#
 - Working with VB.NET
 - Interested in Networking & Cybersecurity
 - Always learning and improving my technical skills
@@ -20,6 +20,7 @@ I'm an IT student passionate about software development, technology, networking,
   - JavaScript
   - Python
   - VB.NET
+  - C#
  
     ## IT & Technology
     - Cisco Packet Tracer
